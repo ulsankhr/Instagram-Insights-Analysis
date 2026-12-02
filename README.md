@@ -140,7 +140,7 @@ post_links = [
 
 print(f"Found {len(post_links)} posts.")
 ```
-
+<img width="300" alt="time1" src="https://github.com/ulsankhr/Instagram-Insights-Analysis/blob/main/img/time3.png" />
 게시물별 페이지에 접근한 후 `<time>` 태그의 `datetime` 속성을 추출했습니다.
 
 ```python
